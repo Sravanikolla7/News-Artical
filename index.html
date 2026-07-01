@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Layout</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>/* General Reset */
+    body {background-image: url(newss.jpg);
+       background-repeat: no-repeat;
+       background-size: cover;
+       text-align: center;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+    
+    /* Article Container */
+    .article {
+      background-image: url(news.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: white;
+      width: 600px;
+      margin: 20px auto;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background-color: #fff;
+      box-shadow: 0 4px 6px rgba(0.1, 0, 0, 0.5);
+      box-sizing: border-box; /* Include padding and border in total width */
+    }
+    
+    /* Article Title */
+    .article-title {
+      font-size: 1.5em;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    
+    /* Article Meta */
+    .article-meta {
+      font-size: 0.9em;
+      color: #c50505;
+      margin-bottom: 15px;
+      border-bottom: 1px solid #1215c0;
+      padding-bottom: 5px;
+    }
+    
+    /* Author with Pseudo-element */
+    .author::before {
+      content: "✍️ ";
+      color: #007bff;
+    }
+    
+    /* Date with Pseudo-element */
+    .date::before {
+      content: "📅 ";
+      color: #1f0d65;
+    }
+    
+    /* Article Content */
+    .article-content {
+      font-size: 1em;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+    
+    /* Read More Button */
+    .read-more {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 1em;
+      float:right; 
+      /* Float button to the right */
+    }
+    
+    .read-more:hover {
+      background-color: #ac1515;
+    }
+    button{
+        background-color: #1215c0;
+    }
+    button:hover{
+        background-color: #300303;
+                   
+    }
+    </style>
+</head>
+<body>
+  <div class="article">
+    <h2 class="article-title">The Importance of News</h2>
+    <p class="article-meta">started by <span class="author">Johann Carolus</span> on <span class="First newspaper published">January 6,1605</span></p>
+    <p class="article-content">
+      News is information about recent events or happenings that are reported through newspapers, television, radio, websites, and social media.
+      <h3>Types of News:</h3>
+
+Political News<br>
+Sports News<br>
+Business News<br>
+Entertainment News<br>
+Science and Technology News<br>
+Health News<br>
+Local News<br>
+    </p>
+    <a href="https://www.eenadu.net/" class="read-more">Read More</a>
+    
+  </div>
+</body>
+</html>
